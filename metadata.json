@@ -1,0 +1,8 @@
+{
+  "name": "Everwell Veterinary Clinic",
+  "description": "Modern boutique veterinary hospital offering comprehensive pet healthcare, preventive medicine, diagnostics, surgery, dentistry, and wellness consultations for dogs and cats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
